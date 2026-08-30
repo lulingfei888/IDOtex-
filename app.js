@@ -5,6 +5,7 @@ const NAV_ITEMS = [
   { href: "chair-covers.html", label: "Chair Covers", page: "chair-covers" },
   { href: "blankets.html", label: "Blankets", page: "blankets" },
   { href: "oem-odm.html", label: "OEM & ODM", page: "oem-odm" },
+  { href: "dropshipping.html", label: "Dropshipping", page: "dropshipping" },
   { href: "about.html", label: "About", page: "about" },
   { href: "contact.html", label: "Contact", page: "contact" },
 ];
@@ -41,30 +42,22 @@ function buildHeader() {
 
   return `
     <header class="site-header">
-      <div class="container header-inner">
-        <a class="brand" href="index.html" aria-label="IDO Textile home">
+      <div class="wrap header-inner">
+        <a class="logo" href="index.html" aria-label="IDO Textile home">
           <img src="assets/logo-mark.svg" alt="" aria-hidden="true">
           <span>
-            <strong>IDO Textile</strong>
-            <small>Home textile export</small>
+            <strong>IDO TEX</strong>
+            <small>Home Textile</small>
           </span>
         </a>
         <button class="menu-toggle" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false">
           ${icon("menu")}
-          <span>Menu</span>
         </button>
         <nav class="nav" id="site-nav" aria-label="Main">
           ${links}
         </nav>
         <div class="header-actions">
-          <a class="btn btn-ghost" href="contact.html">
-            ${icon("mail")}
-            <span>Contact</span>
-          </a>
-          <a class="btn btn-primary" href="contact.html#quote-form">
-            ${icon("arrow")}
-            <span>Request Quote</span>
-          </a>
+          <a class="btn btn-primary" href="contact.html#quote-form">Get a Quote</a>
         </div>
       </div>
     </header>
@@ -75,39 +68,54 @@ function buildFooter() {
   const year = new Date().getFullYear();
   return `
     <footer class="footer">
-      <div class="container footer-grid">
-        <div>
-          <h3>IDO Textile Limited (Nantong)</h3>
-          <p>Factory-direct home textiles for tablecloth, chair cover and blanket programs. OEM, ODM and private label support for global buyers.</p>
-        </div>
-        <div>
-          <h3>Products</h3>
-          <div class="footer-links">
-            <a href="tablecloths.html">Tablecloths</a>
-            <a href="chair-covers.html">Chair Covers</a>
-            <a href="blankets.html">Blankets</a>
-            <a href="products.html">All Categories</a>
+      <div class="wrap footer-top">
+        <div class="brand">
+          <a class="logo" href="index.html" aria-label="IDO Textile home">
+            <img src="assets/logo-mark.svg" alt="" aria-hidden="true">
+            <span>
+              <strong>IDO TEX</strong>
+              <small>Home Textile</small>
+            </span>
+          </a>
+          <p>Nantong-based home textile manufacturer and exporter. Table linens, chair covers and blankets, built for OEM, ODM and wholesale supply.</p>
+          <div class="social">
+            <a href="mailto:elaine@idotextile.com" aria-label="Email">${icon("mail")}</a>
+            <a href="tel:+8617706287859" aria-label="Phone">${icon("phone")}</a>
           </div>
         </div>
         <div>
-          <h3>Services</h3>
-          <div class="footer-links">
-            <a href="oem-odm.html">OEM & ODM</a>
-            <a href="about.html">Company Profile</a>
-            <a href="contact.html#quote-form">Request a Quote</a>
-          </div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="oem-odm.html">OEM & ODM</a></li>
+            <li><a href="dropshipping.html">Dropshipping</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
         </div>
         <div>
-          <h3>Contact</h3>
-          <div class="footer-links">
-            <a href="mailto:elaine@idotextile.com">elaine@idotextile.com</a>
-            <a href="tel:+8617706287859">+86-17706287859</a>
-            <span>No.501 Youth Road, Nantong, Jiangsu, China</span>
-          </div>
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="tablecloths.html">Table Linens</a></li>
+            <li><a href="chair-covers.html">Chair Covers</a></li>
+            <li><a href="blankets.html">Blankets & Throws</a></li>
+            <li><a href="products.html">Mixed Container</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>No.501 Youth Road, Nantong, Jiangsu, China</li>
+            <li><a href="mailto:elaine@idotextile.com">elaine@idotextile.com</a></li>
+            <li><a href="tel:+8617706287859">+86-17706287859</a></li>
+            <li>Alibaba: idotextile.en.alibaba.com</li>
+          </ul>
         </div>
       </div>
-      <div class="container footer-note">
-        <span>© ${year} IDO Textile Limited (Nantong). Trade Assurance, OEM/ODM and private-label programs built for export buyers.</span>
+      <div class="wrap footer-bottom">
+        <span>© ${year} IDO Textile Limited (Nantong). All rights reserved.</span>
+        <span>Home Textile Manufacturer &amp; Exporter</span>
       </div>
     </footer>
   `;
